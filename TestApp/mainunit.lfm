@@ -1,0 +1,11 @@
+object MainForm: TMainForm
+  Left = 217
+  Height = 276
+  Top = 132
+  Width = 384
+  Caption = 'MainForm'
+  ClientHeight = 276
+  ClientWidth = 384
+  OnCreate = FormCreate
+  LCLVersion = '2.0.12.0'
+end
